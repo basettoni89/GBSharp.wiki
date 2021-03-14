@@ -1,0 +1,2 @@
+* Assembler/Linker for GB Development - [https://github.com/gbdev/rgbds](https://github.com/gbdev/rgbds)
+* Hello World examples for GB - [https://github.com/gitendo/helloworld](https://github.com/gitendo/helloworld)
